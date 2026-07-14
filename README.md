@@ -26,6 +26,7 @@ Antes de avanzar, siguen pendientes puntos centrales: capital inicial y cuanto a
 - `docs/03 - Números y proyección financiera.docx`: logica financiera, inversion inicial, costos fijos, ingresos, punto de equilibrio y escenarios.
 - `docs/04 - Acuerdo de socios - temas a definir.docx`: socios formales, aportes, alternativas de estructura, roles, aprobaciones, caja y salida.
 - `docs/05 - Preguntas abiertas y red flags.docx`: preguntas criticas, alertas y condiciones minimas antes de invertir.
+- `docs/06 - Estado definido vs pendiente.docx`: tablero de temas clave con estado Definido / Parcial / Pendiente (que hay y que falta).
 - `docs/Modelo financiero - Veterinaria 24hs.xlsx`: planilla editable para supuestos, inversion inicial, costos, ingresos, flujo, escenarios y break-even.
 
 ## Flujo de Trabajo

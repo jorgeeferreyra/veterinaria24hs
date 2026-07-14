@@ -73,6 +73,8 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 
 - Definiciones operativas de Jorge E. 2026-07-14 impactadas en docs 01–05 (centro de salud, turnos, personal día 1, app propia, derivaciones); **validar con Lautaro**.
 
+- Tablero de estado (Definido / Parcial / Pendiente): ver doc 06.
+
 - Validar con Lautaro / Jorge A. los montos volcados y completar headcount de guardia 24 hs, ingresos y rubros sin monto.
 
 - Definir montos de capital de Jorge E. y Lautaro, valuación del aporte app, rol formal de Jorge A. y dedicación cuantificada de Lautaro.
