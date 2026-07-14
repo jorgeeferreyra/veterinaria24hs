@@ -14,7 +14,7 @@ JORGE A. FERREYRA también es veterinario, tuvo veterinarias durante muchos año
 
 # 2. Oportunidad
 
-La oportunidad combina conocimiento técnico veterinario, experiencia familiar en el rubro, operación previa funcionando y posibilidad de abrir una unidad 24 hs con mayor ticket, urgencias, internación, farmacia y servicios complementarios.
+La oportunidad combina conocimiento técnico veterinario, experiencia familiar en el rubro, operación previa funcionando y la posibilidad de abrir un **centro de salud veterinario 24 hs** con mayor ticket, urgencias, internación, farmacia, estudios/cirugías y alianzas con veterinarias locales que deriven casos complejos (definición Jorge E. 2026-07-14; pendiente validar con Lautaro).
 
 # 3. Posición esperada de JORGE E. FERREYRA
 
@@ -25,16 +25,17 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 | **Área** | **Aporte esperado de JORGE E. FERREYRA** |
 | Capital inicial | Aporte de dinero para apertura, equipamiento, stock, adecuación del local y caja inicial. |
 | Administración | Control financiero, presupuestos, compras de insumos/medicamentos, reclutamiento, documentación, reportes y seguimiento (hipótesis refuerzo: audios 2026-07-09). |
+| Tecnología / app | Definición Jorge E. 2026-07-14: desarrollo de app propia (con su equipo) para gestión e interfaz del cliente / identidad de la mascota; también aporte societario (valuación Pendiente). Pendiente validar con Lautaro. |
 | Estructura societaria | Búsqueda de abogado/contador, constitución, contrato de socios y orden legal. |
 | Gestión de riesgo | Evitar la mezcla entre caja personal, familia, deuda, proveedores y operación diaria. |
-| Estrategia | Visibilidad del negocio, indicadores, tablero y evaluación de expansión futura. |
+| Estrategia | Visibilidad del negocio, indicadores, tablero, alianzas de derivación con veterinarias locales y evaluación de expansión futura. |
 
 # 4. Socios y roles potenciales
 
 |  |  |  |  |
 |----|----|----|----|
 | **Persona** | **Aporte potencial** | **Rol posible** | **Punto a definir** |
-| JORGE E. FERREYRA | Capital + administración + estructura | Socio inversor / administrador | Porcentaje, poder de decisión, recupero de inversión y salida. |
+| JORGE E. FERREYRA | Capital + administración + estructura + app propia | Socio inversor / administrador | Porcentaje, poder de decisión, recupero de inversión, valuación del aporte app y salida. |
 | LAUTARO FERREYRA | Capital + trabajo profesional + operación + dirección médica | Socio operador / director médico e inversor | Monto y proporción de capital (Pendiente); dedicación real, exclusividad, sueldo y objetivos. |
 | JORGE A. FERREYRA | Experiencia, reputación, criterio comercial y red profesional | Socio, asesor, mentor o empleado | Si tendrá o no rol formal y responsabilidad. |
 
@@ -70,9 +71,11 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 
 - Fuentes Charla 30_6 y audios 2026-07-09 ya impactadas en docs 02–05 y planilla (hipótesis; ver `fuentes/REGISTRO_IMPACTO.md`).
 
-- Validar con Lautaro / Jorge A. los montos volcados y completar headcount, ingresos y rubros sin monto.
+- Definiciones operativas de Jorge E. 2026-07-14 impactadas en docs 01–05 (centro de salud, turnos, personal día 1, app propia, derivaciones); **validar con Lautaro**.
 
-- Definir montos de capital de Jorge E. y Lautaro, rol formal de Jorge A. y dedicación cuantificada de Lautaro.
+- Validar con Lautaro / Jorge A. los montos volcados y completar headcount de guardia 24 hs, ingresos y rubros sin monto.
+
+- Definir montos de capital de Jorge E. y Lautaro, valuación del aporte app, rol formal de Jorge A. y dedicación cuantificada de Lautaro.
 
 - Cerrar break-even y escenarios en la planilla.
 

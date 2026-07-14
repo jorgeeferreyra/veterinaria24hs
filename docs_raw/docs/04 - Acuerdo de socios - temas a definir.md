@@ -23,7 +23,7 @@ Datos volcados desde fuentes el 2026-07-14 (hipótesis). Origen principal: audio
 |  |  |  |  |  |
 |----|----|----|----|----|
 | **Socio** | **Aporte de dinero** | **Aporte de trabajo** | **Aporte de activos/contactos** | **Valor asignado** |
-| Jorge E. | Sí (monto Pendiente) | Hipótesis: admin (compras, reclutamiento, caja) — audio 14.56.42 | Pendiente | Pendiente |
+| Jorge E. | Sí (monto Pendiente) | Hipótesis: admin (compras, reclutamiento, caja) — audio 14.56.42 | Definición Jorge E. 2026-07-14: app propia de gestión / interfaz cliente y registro de identidad de mascota, desarrollada con su equipo; también aporte societario. Pendiente validar con Lautaro. Valuación Pendiente. | Pendiente |
 | Lautaro | Sí (monto Pendiente); confirmado como socio inversor además de operador | Hipótesis: operación médica, capacitación, cirugía — audio 14.59.08 | Experiencia 24 hs | Pendiente |
 | Jorge A. | Pendiente | Pendiente | Experiencia / red (contexto proyecto) | Pendiente |
 
@@ -49,7 +49,7 @@ Hipótesis desde audios WhatsApp 2026-07-09. Pendiente de confirmar y formalizar
 | Administración financiera | Jorge E. + Lautaro (gastos “entre los dos”) | Control de entrada de dinero, cierre de caja, seguimiento de gastos; posible automatización. Fuente: audios 14.56.42 y 14.59.08. | Caja diaria que cierra; reportes |
 | Legal y contable | Jorge E. (hipótesis de coordinación) + contador | Contrato, sociedad, impuestos (mencionado Responsable Inscripto — audio 14.59.08), habilitaciones, laboral. | Pendiente |
 | Compras relevantes / insumos | Jorge E. (hipótesis) | Compra de mercadería, insumos y medicamentos; depósito; que no falte stock de internación. Audio 14.56.42. | Stock sin faltantes críticos |
-| Reclutamiento | Jorge E. busca; Lautaro capacita | Conseguir secretaria, repositora, internista, veterinarios (online). Audio 14.56.42. | Puestos cubiertos a tiempo |
+| Reclutamiento | Jorge E. busca; Lautaro capacita | Conseguir secretaria y limpieza desde día 1, internista y veterinarios de guardia (online). Sin repositora dedicada (definición Jorge E. 2026-07-14). | Puestos cubiertos a tiempo |
 | Comercial / marketing | Pendiente | Marca, captación, acuerdos, fidelización. |  |
 
 # 5. Sueldos, honorarios y retiros
@@ -83,7 +83,7 @@ Hipótesis desde audios WhatsApp 2026-07-09. Pendiente de confirmar y formalizar
 
 # 7. Caja, banco y reportes
 
-Hipótesis operativa desde audio 14.56.42 (referencia MyVet + Excel y cierre diario). Pendiente de formalizar.
+Hipótesis operativa desde audio 14.56.42 (cierre diario). Sistema: definición Jorge E. 2026-07-14 (app propia). Pendiente de formalizar.
 
 > **☐** La plata entra en cuenta bancaria de la sociedad.
 >
@@ -91,13 +91,13 @@ Hipótesis operativa desde audio 14.56.42 (referencia MyVet + Excel y cierre dia
 >
 > **☐** Todo gasto relevante debe tener comprobante.
 >
-> **☑** Debe existir sistema de gestión. *(hipótesis: MyVet + Excel, como en la veterinaria de referencia — audio 14.56.42; confirmar producto definitivo)*
+> **☑** Debe existir sistema de gestión. *(definición Jorge E. 2026-07-14: app propia con interfaz para el cliente y registro de identidad de la mascota; aporte societario — valuación Pendiente. Hipótesis previa MyVet + Excel — audio 14.56.42 — superada. Plan B si no llega a la apertura: Pendiente. Pendiente validar con Lautaro.)*
 >
 > **☐** Debe existir reporte mensual.
 >
 > **☑** Debe existir control de caja diaria. *(hipótesis explícita en audio 14.56.42: comandas, cobros y sistema deben cuadrar)*
 >
-> **☑** Debe existir inventario y control de stock. *(hipótesis: depósito + reposición — audio 14.56.42)*
+> **☑** Debe existir inventario y control de stock. *(definición Jorge E. 2026-07-14: reposición por secretaria + veterinario con aviso del sistema; sin puesto de repositora)*
 >
 > **☐** Debe definirse quién puede firmar pagos o transferencias.
 

@@ -16,10 +16,10 @@ Antes de poner capital, el objetivo es saber cuánto dinero hace falta para abri
 | **Rubro** | **Monto estimado** | **Responsable de estimar** | **Observaciones** |
 |----|----|----|----|
 | Alquiler / depósito / garantía | Pendiente (garantía no informada) | Jorge / Lautaro | Charla 30_6 solo da alquiler mensual (ver costos). |
-| Adecuación del local | Pendiente | Jorge | Charla 30_6: durlock, escritorio a medida, muebles, luces; ideal local ya armado (scouting). Sin monto. |
+| Adecuación del local | Pendiente | Jorge | Definición Jorge E. 2026-07-14: se adecua; priorizar local con mobiliario útil existente. Charla 30_6: durlock, escritorio a medida, muebles, luces. Monto y plazo Pendiente. Pendiente validar con Lautaro. |
 | Equipamiento médico | 25.000.000 | Jorge (Charla 30_6) | Rayos 15.000.000 + ecógrafo 8.000.000 + camillas 2.000.000. Instrumental de consultorio/quirófano: sin monto (Lautaro, 2/7). |
 | Mobiliario / IT | Pendiente | Lautaro / Jorge | Charla: fotocopiadora, computadora, tele — sin montos. |
-| Sistema de gestión | Pendiente | Jorge E. | Hipótesis MyVet (audio 14.56.42); costo no informado. |
+| Sistema de gestión | Pendiente | Jorge E. | Definición Jorge E. 2026-07-14: app propia (su equipo); aporte societario — valuación Pendiente. Costo para la sociedad Pendiente. Hipótesis previa MyVet (audio 14.56.42) superada. Plan B si no llega a la apertura: Pendiente. |
 | Habilitaciones | Pendiente |  |  |
 | Stock farmacia / insumos | 6.000.000 | Jorge (Charla 30_6) | Rubro “Stock 6.000.000”; no desglosa farmacia vs alimentos. |
 | Stock alimentos/accesorios | Pendiente / posible inclusión en stock |  | Ver nota arriba. |
@@ -34,13 +34,13 @@ Antes de poner capital, el objetivo es saber cuánto dinero hace falta para abri
 |------------------------|----------------------------|-------------------|
 | Alquiler               | 2.000.000                  | Charla 30_6. Pendiente de confirmar. |
 | Sueldos veterinarios   | Pendiente (sin headcount)  | Ver tabla de honorarios de referencia en doc 02 / abajo. No inventar total mensual. |
-| Sueldos auxiliares     | Pendiente                  | Internista, secretaria, reposición — audios; montos no definidos. |
-| Nocturnidad / guardias | Pendiente (sin headcount)  | Referencia por turno en Charla 30_6; falta cantidad de guardias/mes. |
+| Sueldos auxiliares     | Pendiente                  | Internista; secretaria desde día 1 (definición Jorge E. 2026-07-14). Sin puesto de reposición. Montos no definidos. |
+| Nocturnidad / guardias | Pendiente (sin headcount)  | Guardia 24 hs siempre cubierta: 3×8 o 4×6 (definición Jorge E. 2026-07-14). Referencia por turno en Charla 30_6; falta cantidad de personas/mes. |
 | Cargas sociales        | Pendiente                  | Audio 14.59.08 menciona Responsable Inscripto. |
 | Servicios              | 190.000                    | Luz 100.000 + gas 40.000 + cable/internet 50.000 (Charla 30_6). |
 | Contador               | Pendiente                  |  |
-| Sistema de gestión     | Pendiente                  |  |
-| Limpieza               | Pendiente                  | Hipótesis arranque: día por medio (audio 14.59.08). |
+| Sistema de gestión     | Pendiente                  | App propia (definición Jorge E. 2026-07-14). Costo de mantenimiento / hosting Pendiente. |
+| Limpieza               | Pendiente                  | Desde día 1 (definición Jorge E. 2026-07-14). Modalidad y monto Pendiente. |
 | Seguro                 | Pendiente                  |  |
 | Marketing recurrente   | Pendiente                  |  |
 | Otros costos fijos     | Pendiente                  |  |
