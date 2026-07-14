@@ -1,0 +1,10 @@
+Dashboard - Veterinaria 24 hs,,,,,
+,,,,,
+Indicador,Valor,Fuente / fórmula,,Checklist de decisión,Estado
+Inversión inicial total,0,='Inversión inicial'!B14,,Modelo de negocio completo,Pendiente
+Costos fijos mensuales,0,='Costos mensuales'!B16,,Números completos,Pendiente
+Facturación mensual proyectada,9174800,='Ingresos proyectados'!D14,,Roles definidos,Pendiente
+Resultado operativo mensual,4587400,='Escenarios'!F5,,Acuerdo de socios borrador,Pendiente
+Break-even mensual,0,='Break-even'!B6,,Abogado consultado,Pendiente
+Diferencia vs break-even,9174800,='Break-even'!B8,,Contador consultado,Pendiente
+Caja acumulada mes 12,55048800,='Flujo 12 meses'!H15,,Cláusula de salida definida,Pendiente

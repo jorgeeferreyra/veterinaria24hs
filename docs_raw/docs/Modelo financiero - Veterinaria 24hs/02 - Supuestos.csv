@@ -1,0 +1,16 @@
+Supuestos principales - Veterinaria 24 hs,,,
+,,,
+Categoría,Supuesto,Valor editable,Notas
+Modelo,Margen bruto promedio,0.5,Usado para break-even si no hay margen detallado.
+Modelo,Meses de caja inicial,6,Cantidad de meses que se quiere financiar al inicio.
+Operación,Consultas generales por día,15,Cambiar según zona y demanda esperada.
+Operación,Urgencias nocturnas por semana,14,Clave para validar viabilidad 24 hs.
+Operación,Días abiertos por mes,30,Para 24 hs debería ser 30/31.
+Ticket,Ticket consulta general,15000,Input editable.
+Ticket,Ticket urgencia nocturna,40000,Input editable.
+Ticket,Ticket internación día,35000,Input editable.
+Ticket,Ticket cirugía promedio,120000,Input editable.
+Ticket,Ticket farmacia promedio,18000,Input editable.
+Ticket,Ticket alimentos/accesorios,25000,Input editable.
+Escenario,Factor pesimista,0.7,Aplicado sobre ingresos del caso medio.
+Escenario,Factor optimista,1.25,Aplicado sobre ingresos del caso medio.
