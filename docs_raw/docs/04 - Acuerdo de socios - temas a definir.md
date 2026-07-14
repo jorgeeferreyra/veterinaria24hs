@@ -6,13 +6,15 @@
 |----|
 | Uso del documento: llegar ordenados al abogado. No reemplaza asesoramiento legal ni contable. |
 
+Datos volcados desde fuentes el 2026-07-14 (hipótesis). Origen principal: audios WhatsApp 2026-07-09. No se completan porcentajes ni montos de aporte sin confirmación.
+
 # 1. Socios formales
 
 |  |  |  |  |
 |----|----|----|----|
 | **Persona** | **¿Será socio formal?** | **Participación tentativa** | **Observaciones** |
 | Jorge E. |  |  |  |
-| Lautaro |  |  |  |
+| Lautaro |  |  | Socio operador e inversor; aporte de capital confirmado cualitativamente (monto Pendiente). |
 | Jorge A. |  |  |  |
 | Otro/a |  |  |  |
 
@@ -21,31 +23,34 @@
 |  |  |  |  |  |
 |----|----|----|----|----|
 | **Socio** | **Aporte de dinero** | **Aporte de trabajo** | **Aporte de activos/contactos** | **Valor asignado** |
-| Jorge E. |  |  |  |  |
-| Lautaro |  |  |  |  |
-| Jorge A. |  |  |  |  |
+| Jorge E. | Sí (monto Pendiente) | Hipótesis: admin (compras, reclutamiento, caja) — audio 14.56.42 | Pendiente | Pendiente |
+| Lautaro | Sí (monto Pendiente); confirmado como socio inversor además de operador | Hipótesis: operación médica, capacitación, cirugía — audio 14.59.08 | Experiencia 24 hs | Pendiente |
+| Jorge A. | Pendiente | Pendiente | Experiencia / red (contexto proyecto) | Pendiente |
 
 # 3. Alternativas de estructura
 
 |  |  |  |  |
 |----|----|----|----|
 | **Alternativa** | **Descripción** | **Ventaja** | **Riesgo** |
-| Sociedad 50/50 | Jorge E. aporta capital y el Lautaro operación. | Simple de entender. | Puede ser injusto si los aportes no son equivalentes. |
-| Mayoría de Jorge E. | Jorge E. aporta más capital y conserva control mayoritario. | Protege al inversor. | Puede desmotivar al operador si no está bien balanceado. |
-| Préstamo | Jorge E. presta dinero con interés y garantías. | Menos conflicto societario. | Menor participación en el upside. |
-| Vesting | El Lautaro consolida participación con permanencia y objetivos. | Protege contra salida temprana. | Requiere contrato claro. |
+| Sociedad 50/50 | Ambos aportan capital; Lautaro además aporta operación/dirección médica. Proporciones de dinero Pendiente. | Simple de entender si los aportes totales se equilibran. | Puede ser injusto si capital + trabajo no se valúan con claridad. |
+| Mayoría de un inversor | Quien aporte más capital (Jorge E. o Lautaro) conserva control mayoritario. Montos Pendiente. | Protege al mayor aportante de capital. | Puede desmotivar al otro socio si el trabajo operativo no se reconoce. |
+| Préstamo | Uno o ambos prestan dinero con interés y garantías, además o en lugar de capital societario. | Menos conflicto societario sobre %. | Menor participación en el upside para quien presta. |
+| Vesting | El Lautaro consolida parte de su participación con permanencia y objetivos (además de su aporte de capital). | Protege contra salida temprana del operador. | Requiere contrato claro. |
 
 # 4. Roles y responsabilidades
+
+Hipótesis desde audios WhatsApp 2026-07-09. Pendiente de confirmar y formalizar.
 
 |  |  |  |  |
 |----|----|----|----|
 | **Rol** | **Responsable** | **Responsabilidades** | **Indicador de cumplimiento** |
-| Dirección médica |  | Protocolos, calidad médica, equipo veterinario, decisiones clínicas. |  |
-| Operación diaria |  | Turnos, atención, proveedores, coordinación del local. |  |
-| Administración financiera |  | Caja, pagos, reportes, presupuestos, control de gastos. |  |
-| Legal y contable |  | Contrato, sociedad, impuestos, habilitaciones, laboral. |  |
-| Compras relevantes |  | Equipamiento, obras, stock inicial, contratos mayores. |  |
-| Comercial / marketing |  | Marca, captación, acuerdos, fidelización. |  |
+| Dirección médica | Lautaro (hipótesis) | Protocolos, calidad médica, entrevistas y capacitación de veterinarios, cirugía, respaldo clínico. | Pendiente definir métricas |
+| Operación diaria | Lautaro al inicio (hipótesis) | “Poner el pecho” como veterinario; turnos; coordinación; ir cuando haga falta. | Pendiente |
+| Administración financiera | Jorge E. + Lautaro (gastos “entre los dos”) | Control de entrada de dinero, cierre de caja, seguimiento de gastos; posible automatización. Fuente: audios 14.56.42 y 14.59.08. | Caja diaria que cierra; reportes |
+| Legal y contable | Jorge E. (hipótesis de coordinación) + contador | Contrato, sociedad, impuestos (mencionado Responsable Inscripto — audio 14.59.08), habilitaciones, laboral. | Pendiente |
+| Compras relevantes / insumos | Jorge E. (hipótesis) | Compra de mercadería, insumos y medicamentos; depósito; que no falte stock de internación. Audio 14.56.42. | Stock sin faltantes críticos |
+| Reclutamiento | Jorge E. busca; Lautaro capacita | Conseguir secretaria, repositora, internista, veterinarios (online). Audio 14.56.42. | Puestos cubiertos a tiempo |
+| Comercial / marketing | Pendiente | Marca, captación, acuerdos, fidelización. |  |
 
 # 5. Sueldos, honorarios y retiros
 
@@ -78,19 +83,21 @@
 
 # 7. Caja, banco y reportes
 
+Hipótesis operativa desde audio 14.56.42 (referencia MyVet + Excel y cierre diario). Pendiente de formalizar.
+
 > **☐** La plata entra en cuenta bancaria de la sociedad.
 >
 > **☐** No se mezcla caja personal con caja del negocio.
 >
 > **☐** Todo gasto relevante debe tener comprobante.
 >
-> **☐** Debe existir sistema de gestión.
+> **☑** Debe existir sistema de gestión. *(hipótesis: MyVet + Excel, como en la veterinaria de referencia — audio 14.56.42; confirmar producto definitivo)*
 >
 > **☐** Debe existir reporte mensual.
 >
-> **☐** Debe existir control de caja diaria.
+> **☑** Debe existir control de caja diaria. *(hipótesis explícita en audio 14.56.42: comandas, cobros y sistema deben cuadrar)*
 >
-> **☐** Debe existir inventario y control de stock.
+> **☑** Debe existir inventario y control de stock. *(hipótesis: depósito + reposición — audio 14.56.42)*
 >
 > **☐** Debe definirse quién puede firmar pagos o transferencias.
 
@@ -99,7 +106,7 @@
 |  |  |
 |----|----|
 | **Tema** | **Pregunta a resolver** |
-| Dedicación del Lautaro | ¿Cuántas horas semanales dedicará al nuevo negocio? |
+| Dedicación del Lautaro | ¿Cuántas horas semanales dedicará al nuevo negocio? Hipótesis parcial (audio 14.59.08): al inicio presencia intensa; luego reduciría horas contratando más personal. Pendiente cuantificar. |
 | Trabajo en otra veterinaria 24 hs | ¿Seguirá trabajando allí? ¿Es compatible? |
 | Conflicto de interés | ¿Tiene restricciones con su empleador actual? |
 | No competencia | ¿Podrá trabajar o asociarse a otra veterinaria competidora? |

@@ -8,7 +8,7 @@
 
 # 1. Contexto
 
-El proyecto consiste en evaluar la apertura de una veterinaria 24 hs impulsada por LAUTARO FERREYRA, veterinario con experiencia actual en una veterinaria 24 hs, con posible participación de JORGE E. FERREYRA como socio inversor y administrador.
+El proyecto consiste en evaluar la apertura de una veterinaria 24 hs impulsada por LAUTARO FERREYRA, veterinario con experiencia actual en una veterinaria 24 hs, como socio operador e inversor, con posible participación de JORGE E. FERREYRA también como socio inversor y administrador.
 
 JORGE A. FERREYRA también es veterinario, tuvo veterinarias durante muchos años en distintas ciudades, desarrolló negocios rentables e inclusive una obra social de pequeños animales. Actualmente trabaja en un hospital veterinario y ya participa junto con LAUTARO FERREYRA en una veterinaria abierta hace aproximadamente dos años.
 
@@ -24,7 +24,7 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 |----|----|
 | **Área** | **Aporte esperado de JORGE E. FERREYRA** |
 | Capital inicial | Aporte de dinero para apertura, equipamiento, stock, adecuación del local y caja inicial. |
-| Administración | Control financiero, presupuestos, compras relevantes, documentación, reportes y seguimiento. |
+| Administración | Control financiero, presupuestos, compras de insumos/medicamentos, reclutamiento, documentación, reportes y seguimiento (hipótesis refuerzo: audios 2026-07-09). |
 | Estructura societaria | Búsqueda de abogado/contador, constitución, contrato de socios y orden legal. |
 | Gestión de riesgo | Evitar la mezcla entre caja personal, familia, deuda, proveedores y operación diaria. |
 | Estrategia | Visibilidad del negocio, indicadores, tablero y evaluación de expansión futura. |
@@ -35,7 +35,7 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 |----|----|----|----|
 | **Persona** | **Aporte potencial** | **Rol posible** | **Punto a definir** |
 | JORGE E. FERREYRA | Capital + administración + estructura | Socio inversor / administrador | Porcentaje, poder de decisión, recupero de inversión y salida. |
-| LAUTARO FERREYRA | Trabajo profesional + operación + dirección médica | Socio operador / director médico | Dedicación real, exclusividad, sueldo y objetivos. |
+| LAUTARO FERREYRA | Capital + trabajo profesional + operación + dirección médica | Socio operador / director médico e inversor | Monto y proporción de capital (Pendiente); dedicación real, exclusividad, sueldo y objetivos. |
 | JORGE A. FERREYRA | Experiencia, reputación, criterio comercial y red profesional | Socio, asesor, mentor o empleado | Si tendrá o no rol formal y responsabilidad. |
 
 # 5. Hipótesis iniciales a validar
@@ -60,20 +60,20 @@ JORGE E. FERREYRA no participaría en la operatoria diaria ni en la atención ve
 |----|----|----|
 | **Tema** | **Decisión necesaria** | **Responsable sugerido** |
 | Modelo jurídico | Sociedad, préstamo, participación con vesting u otra estructura. | Abogado + contador + socios |
-| Capital inicial | Cuánto dinero hace falta para abrir y sostener la operación. | LAUTARO + JORGE A. + JORGE E. |
-| Participaciones | Qué porcentaje corresponde a cada aporte. | Socios + abogado |
+| Capital inicial | Cuánto dinero hace falta para abrir y sostener la operación, y cuánto aporta cada inversor (JORGE E. y LAUTARO). | LAUTARO + JORGE A. + JORGE E. |
+| Participaciones | Qué porcentaje corresponde a cada aporte (capital y trabajo). | Socios + abogado |
 | Dedicación | Qué tiempo real tendrá el LAUTARO en el negocio. | LAUTARO |
 | Caja y control | Cómo se manejarán cuentas, pagos, caja diaria y reportes. | JORGE E. + contador |
 | Salida | Cómo puede salir un socio y cómo se valúa su parte. | Abogado + socios |
 
 # 7. Próximos pasos
 
-- Completar el documento de Modelo de negocio y operación.
+- Fuentes Charla 30_6 y audios 2026-07-09 ya impactadas en docs 02–05 y planilla (hipótesis; ver `fuentes/REGISTRO_IMPACTO.md`).
 
-- Completar la planilla Modelo financiero - Veterinaria 24 hs.
+- Validar con Lautaro / Jorge A. los montos volcados y completar headcount, ingresos y rubros sin monto.
 
-- Definir roles preliminares de JORGE E., LAUTARO y JORGE A.
+- Definir montos de capital de Jorge E. y Lautaro, rol formal de Jorge A. y dedicación cuantificada de Lautaro.
 
-- Identificar preguntas abiertas y red flags.
+- Cerrar break-even y escenarios en la planilla.
 
-- Recién después de consultar abogado y contador con documentación ordenada.
+- Recién después consultar abogado y contador con documentación ordenada.

@@ -50,6 +50,16 @@ No editar directamente archivos `.docx` o `.xlsx` desde el agente salvo que el u
 - Los `.csv` en `docs_raw/docs/Modelo financiero - Veterinaria 24hs/` son solo exportaciones de lectura.
 - `fuentes/` sirve para verificar origen de informacion, pero no reemplaza las decisiones documentadas en `docs/`.
 
+## Impacto de Fuentes
+
+Antes de volcar material de `fuentes/` o `docs_raw/fuentes/` a documentos formales:
+
+1. Leer `fuentes/REGISTRO_IMPACTO.md`.
+2. Si la fuente esta en estado `IMPACTADA`, no volver a cargarla salvo pedido explicito del usuario o que la fuente se haya actualizado de forma material.
+3. Tras un impacto nuevo o reimpacto autorizado: registrar archivo, fecha, documentos destino y estado en `fuentes/REGISTRO_IMPACTO.md`.
+4. No renombrar ni alterar el contenido crudo de las fuentes al marcarlas; el registro es la lista de control.
+5. Al impactar, tratar los datos como hipotesis atribuidas a fuente (no como decisiones cerradas) y no inventar lo que la fuente no trae.
+
 ## No Inventar Datos
 
 No completar ni asumir sin confirmacion explicita del usuario:

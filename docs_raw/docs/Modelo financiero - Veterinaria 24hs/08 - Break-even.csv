@@ -1,8 +1,8 @@
 Punto de equilibrio,,,
 ,,,
 Concepto,Valor,Fórmula / fuente,Notas
-Costos fijos mensuales,0,='Costos mensuales'!B16,
-Margen bruto promedio,0.5,='Supuestos'!C4,Facturación que queda para cubrir costos fijos.
-Facturación mensual necesaria para empatar,0,=B4/B5,
-Facturación mensual proyectada caso medio,9174800,='Ingresos proyectados'!D14,
-Diferencia vs break-even,9174800,=B7-B6,Positivo: sobra; negativo: falta.
+Costos fijos mensuales,,='Costos mensuales'!B16,
+Margen bruto promedio,,='Supuestos'!C4,Facturación que queda para cubrir costos fijos.
+Facturación mensual necesaria para empatar,,=B4/B5,
+Facturación mensual proyectada caso medio,,='Ingresos proyectados'!D14,
+Diferencia vs break-even,,=B7-B6,Positivo: sobra; negativo: falta.

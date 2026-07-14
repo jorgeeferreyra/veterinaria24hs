@@ -11,21 +11,22 @@
 |  |  |  |  |
 |----|----|----|----|
 | **Pregunta** | **Responsable de responder** | **Estado** | **Notas** |
-| ¿Cuánto capital inicial hace falta? |  | Pendiente |  |
-| ¿Cuánta caja adicional hace falta para sostener 6 a 12 meses? |  | Pendiente |  |
+| ¿Cuánto capital inicial hace falta? | Lautaro + Jorge A. + Jorge E. | Parcial | Charla 30_6 aporta ítems (stock 6M, rayos 15M, ecógrafo 8M, camillas 2M). Faltan adecuación, IT, instrumental, garantías, caja. Ver doc 03 y planilla. Jorge E. y Lautaro son ambos inversores; falta definir cuánto aporta cada uno. |
+| ¿Cuánto capital aporta cada socio inversor (Jorge E. y Lautaro)? | Jorge E. + Lautaro | Pendiente | Confirmado cualitativamente que Lautaro también aporta capital. Monto y naturaleza (capital / préstamo / mix) Pendiente. |
+| ¿Cuánta caja adicional hace falta para sostener 6 a 12 meses? |  | Pendiente | Sin headcount cerrado no se puede calcular. |
 | ¿Cuál es el punto de equilibrio mensual? |  | Pendiente |  |
 | ¿Cuántas consultas diarias se necesitan para cubrir costos? |  | Pendiente |  |
-| ¿Qué dedicación real tendrá el Lautaro? |  | Pendiente |  |
-| ¿Seguirá trabajando en otra veterinaria 24 hs? |  | Pendiente |  |
-| ¿Qué rol tendrá Jorge A.? |  | Pendiente |  |
-| ¿Quién manejará la caja? |  | Pendiente |  |
-| ¿Qué sistema de gestión se usará? |  | Pendiente |  |
-| ¿Cómo se contratará al personal? |  | Pendiente |  |
+| ¿Qué dedicación real tendrá el Lautaro? | Lautaro | Parcial | Audio 14.59.08: presencia intensa al inicio; luego relajar contratando. Pendiente horas/semana. |
+| ¿Seguirá trabajando en otra veterinaria 24 hs? | Lautaro | Pendiente |  |
+| ¿Qué rol tendrá Jorge A.? | Socios | Pendiente |  |
+| ¿Quién manejará la caja? | Jorge E. + Lautaro | Parcial | Audio 14.56.42: control admin a cargo de Jorge E.; gastos “entre los dos” (14.59.08). Pendiente formalizar firmantes. |
+| ¿Qué sistema de gestión se usará? | Jorge E. + Lautaro | Parcial | Hipótesis MyVet + Excel (audio 14.56.42, referencia de otra vet). Confirmar producto. |
+| ¿Cómo se contratará al personal? | Jorge E. + Lautaro | Parcial | Jorge E. busca online; Lautaro capacita/entrevistas (audios 14.56.42 y 14.59.08). |
 | ¿Qué pasa si hay que poner más dinero? |  | Pendiente |  |
 | ¿Qué pasa si uno de los socios quiere salir? |  | Pendiente |  |
 | ¿Qué pasa si el negocio no llega al punto de equilibrio? |  | Pendiente |  |
 | ¿Cuándo se repartirían ganancias? |  | Pendiente |  |
-| ¿Cómo se evita mezclar familia y negocio? |  | Pendiente |  |
+| ¿Cómo se evita mezclar familia y negocio? |  | Pendiente | Mitigación operativa sugerida: caja diaria + sistema (audio 14.56.42); falta marco societario. |
 
 # 2. Red flags
 
@@ -47,11 +48,11 @@
 
 > **☐** No poner dinero sin contrato o estructura formal.
 >
-> **☐** Definir si el aporte de Jorge E. es capital, préstamo o combinación.
+> **☐** Definir si el aporte de Jorge E. y el de Lautaro son capital, préstamo o combinación, y en qué montos.
 >
 > **☐** Definir cuenta bancaria y sistema de gestión.
 >
-> **☐** Definir rol, dedicación y sueldo de Lautaro.
+> **☐** Definir rol, dedicación y sueldo de Lautaro (además de su rol como socio inversor).
 >
 > **☐** Definir rol del Jorge A.
 >
@@ -73,4 +74,4 @@ Para mí no alcanza con que sea buen negocio en general. Necesito saber cuánto 
 
 # 5. Próxima tarea concreta
 
-Pedir a Lautaro y a Jorge A. que completen el presupuesto de inversión inicial y el flujo mensual estimado para 12 meses en tres escenarios: pesimista, medio y optimista. Hasta no ver eso, no se está evaluando un negocio; se está evaluando una intuición.
+Completar lo que las fuentes aún no cierran: (1) headcount y costo mensual total de personal 24 hs; (2) montos faltantes de adecuación, IT e instrumental; (3) proyección de ingresos y break-even; (4) rol de Jorge A. y reglas societarias. Pedir a Lautaro y a Jorge A. que validen o corrijan los montos ya volcados (Charla 30_6) y armar escenarios pesimista / medio / optimista. Hasta no ver eso, no se está evaluando un negocio; se está evaluando una intuición.

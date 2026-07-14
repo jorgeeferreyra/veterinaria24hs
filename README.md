@@ -8,9 +8,9 @@ Este repositorio no contiene codigo de una aplicacion. Contiene documentos de an
 
 El proyecto esta en etapa de evaluacion. La oportunidad combina experiencia veterinaria familiar, conocimiento operativo de una veterinaria 24 hs y la posibilidad de abrir una unidad con urgencias, internacion, farmacia, estudios y servicios complementarios.
 
-La posicion esperada de Jorge E. Ferreyra seria aportar capital, ordenar la estructura administrativa, coordinar aspectos legales y contables, colaborar con la organizacion societaria y hacer seguimiento financiero. Lautaro Ferreyra aportaria direccion medica y operacion. Jorge A. Ferreyra podria aportar experiencia, criterio comercial y red profesional, pero su rol formal todavia debe definirse.
+La posicion esperada de Jorge E. Ferreyra seria aportar capital, ordenar la estructura administrativa, coordinar aspectos legales y contables, colaborar con la organizacion societaria y hacer seguimiento financiero. Lautaro Ferreyra aportaria capital, direccion medica y operacion (socio operador e inversor). Jorge A. Ferreyra podria aportar experiencia, criterio comercial y red profesional, pero su rol formal todavia debe definirse.
 
-Antes de avanzar, siguen pendientes puntos centrales: capital inicial, caja para sostener 6 a 12 meses, punto de equilibrio, dedicacion real de Lautaro, rol de Jorge A., manejo de caja, sistema de gestion, contratacion de personal, reglas ante nuevos aportes de dinero, salida de socios y reparto de utilidades.
+Antes de avanzar, siguen pendientes puntos centrales: capital inicial y cuanto aporta cada inversor (Jorge E. y Lautaro), caja para sostener 6 a 12 meses, punto de equilibrio, dedicacion real de Lautaro, rol de Jorge A., manejo de caja, sistema de gestion, contratacion de personal, reglas ante nuevos aportes de dinero, salida de socios y reparto de utilidades.
 
 ## Estructura
 
@@ -47,10 +47,10 @@ La planilla `docs/Modelo financiero - Veterinaria 24hs.xlsx` sigue siendo la fue
 
 ## Proximos Pasos
 
-1. Completar el documento de modelo de negocio y operacion.
-2. Completar la planilla del modelo financiero.
-3. Definir roles preliminares de Jorge E., Lautaro y Jorge A.
-4. Identificar preguntas abiertas y red flags.
+1. Validar con Lautaro / Jorge A. los datos ya volcados desde fuentes (hipotesis en docs 02-05 y planilla; ver `fuentes/REGISTRO_IMPACTO.md`).
+2. Completar headcount, ingresos, rubros sin monto y break-even en la planilla.
+3. Definir rol formal de Jorge A. y dedicacion cuantificada de Lautaro.
+4. Cerrar reglas societarias basicas pendientes (doc 04).
 5. Consultar abogado y contador con la documentacion ordenada antes de comprometer dinero.
 
 ## Criterio de Decision
